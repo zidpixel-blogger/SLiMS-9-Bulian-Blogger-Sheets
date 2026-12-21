@@ -148,7 +148,7 @@ footer.c-footer { margin-top: auto; flex-shrink: 0; width: 100%; }
 <section class='cp-contact'>
   <div class='cp-contact-row'>
     <div class='cp-contact-col'>
-      <iframe allowfullscreen='allowfullscreen' class='cp-contact-map' loading='lazy' src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.288723306273!2d106.80038831428296!3d-6.225610995493402!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f14efd9abf05%3A0x1659580cc6981749!2sPerpustakaan+Kemendikbud!5e0!3m2!1sid!2sid!4v1516601731218'/>
+      <iframe allowfullscreen='allowfullscreen' class='cp-contact-map' loading='lazy' src='https://www.google.com/maps?q=Indonesia&amp;output=embed'/>
     </div>
     <div class='cp-contact-col cp-contact-info'>
       <h4>ZidLib</h4>
@@ -158,10 +158,10 @@ footer.c-footer { margin-top: auto; flex-shrink: 0; width: 100%; }
         <span><i class='fas fa-fax'/> Fax. (021) 9172638</span>
       </p>
       <p class='cp-contact-social'>
-        <a aria-label='Facebook' class='cp-sos-fb' href='https://www.facebook.com/groups/senayan.slims' rel='noopener' target='_blank'><i class='fab fa-facebook-square'/></a>
-        <a aria-label='Twitter' class='cp-sos-tw' href='https://twitter.com/slims_official' rel='noopener' target='_blank'><i class='fab fa-twitter-square'/></a>
-        <a aria-label='YouTube' class='cp-sos-yt' href='https://youtube.com' rel='noopener' target='_blank'><i class='fab fa-youtube'/></a>
-        <a aria-label='Instagram' class='cp-sos-ig' href='https://instagram.com/slims.sdc' rel='noopener' target='_blank'><i class='fab fa-instagram'/></a>
+        <a aria-label='Facebook' class='cp-sos-fb' href='https://zidpixel.blogspot.com' rel='noopener' target='_blank'><i class='fab fa-facebook-square'/></a>
+        <a aria-label='Twitter' class='cp-sos-tw' href='https://zidpixel.blogspot.com' rel='noopener' target='_blank'><i class='fab fa-twitter-square'/></a>
+        <a aria-label='YouTube' class='cp-sos-yt' href='https://zidpixel.blogspot.com' rel='noopener' target='_blank'><i class='fab fa-youtube'/></a>
+        <a aria-label='Instagram' class='cp-sos-ig' href='https://zidpixel.blogspot.com' rel='noopener' target='_blank'><i class='fab fa-instagram'/></a>
       </p>
     </div>
   </div>
@@ -185,7 +185,7 @@ footer.c-footer { margin-top: auto; flex-shrink: 0; width: 100%; }
       <div class='col-md-5 cp-footer-col'>
         <h4 class='mb-4'>Tentang Kami</h4>
         <p>ZidLib adalah sistem perpustakaan digital yang dibangun di atas <b>Blogger</b>, dengan <b>Google Apps Script</b> sebagai backend dan <b>Google Sheets</b> sebagai database. Terinspirasi dari SLiMS, tanpa perlu sewa hosting, domain, dan server sendiri.</p>
-        <p>Semua fitur katalog, sirkulasi, keanggotaan, hingga panel admin berjalan langsung dari ekosistem Google yang gratis dan aman. Demo ini dikembangkan oleh <a href='https://portofoliodigitalzidanarkanasasongko.blogspot.com/' target='_blank'>Zidan Arkana Sasongko</a>.</p>
+        <p>Semua fitur katalog, sirkulasi, keanggotaan, hingga panel admin berjalan langsung dari ekosistem Google yang gratis dan aman. Web ini dikembangkan oleh <a href='https://portofoliodigitalzidanarkanasasongko.blogspot.com/' target='_blank'>Zidan Arkana Sasongko</a>.</p>
       </div>
       <div class='col-md-4 cp-footer-col'>
         <h4 class='mb-4'>Cari</h4>
@@ -197,7 +197,7 @@ footer.c-footer { margin-top: auto; flex-shrink: 0; width: 100%; }
           </div>
         </form>
         <hr class='cp-footer-hr'/>
-        <a class='btn btn-outline-success mb-2' href='https://zidpixel.biz.id' target='_blank'><i class='fas fa-rocket mr-2'/> Pasang di Perpustakaanmu</a>
+        <a class='btn btn-outline-success mb-2' href='https://zidpixel.blogspot.com' target='_blank'><i class='fas fa-rocket mr-2'/> Pasang di Perpustakaanmu</a>
         <a class='btn btn-outline-light mb-2' href='https://portofoliodigitalzidanarkanasasongko.blogspot.com/' target='_blank'><i class='fas fa-briefcase mr-2'/> Portofolio Pembuat</a>
       </div>
     </div>
@@ -280,7 +280,7 @@ function cpFooterSearch(e){
 <script>
 //<![CDATA[
 /* ====================== CORE ====================== */
-var GAS_URL = 'https://script.google.com/macros/s/AKfycbyHXRPhlg3q635eDNPyyW_Xeh8INJHepTVAsf8hZO009tJwKb5fP_AOApaGKVgjg-m7/exec';
+var GAS_URL = 'ISI-DENGAN-URL-APPSCRIPTMU';
 var NOCOVER = 'data:image/svg+xml;utf8,' + encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' width='120' height='160'><rect width='120' height='160' fill='#dee2e6'/><text x='60' y='85' font-size='11' text-anchor='middle' fill='#6c757d' font-family='Arial'>Tidak ada cover</text></svg>");
 
 function esc(s) {
@@ -377,7 +377,7 @@ var topics = [
 ];
 function topicList(list) {
   return list.map(function (t) {
-    return '<li class="d-flex justify-content-center align-items-center m-2"><a href="#/katalog?q=' + encodeURIComponent(t.label) + '" class="d-flex flex-column"><img alt="" src="' + t.img + '" width="80" class="mb-3 mx-auto"/>' + esc(t.label) + '</a></li>';
+    return '<li class="d-flex justify-content-center align-items-center m-2"><a href="#/katalog?q=' + encodeURIComponent(t.q || t.label) + '" class="d-flex flex-column"><img alt="" src="' + t.img + '" width="80" class="mb-3 mx-auto"/>' + esc(t.label) + '</a></li>';
   }).join('');
 }
 
@@ -486,9 +486,18 @@ function viewDetail(id) {
     if (!b) return '<div class="empty-box">Buku tidak ditemukan.</div>';
     var ok = b.availability === 'available', ms = lsGet('cp_member');
     var row = function (l, v) { return '<tr><th style="width:150px;">' + l + '</th><td>' + (esc(v) || '-') + '</td></tr>'; };
+    var cnt = { 'Tersedia': 0, 'Dipinjam': 0, 'Tidak dipinjamkan': 0, 'Hilang': 0, 'Rusak': 0, 'Diperbaiki': 0 };
+    (b.items || []).forEach(function (i) {
+      var s = String(i.status || '');
+      Object.keys(cnt).forEach(function (k) { if (s.indexOf(k) === 0) cnt[k]++; });
+    });
+    var sumHtml = '<span class="badge badge-light ml-2">Total ' + b.stock + ' eksemplar</span> ' +
+      [['Tersedia', 'success'], ['Dipinjam', 'danger'], ['Tidak dipinjamkan', 'secondary'], ['Hilang', 'dark'], ['Rusak', 'warning'], ['Diperbaiki', 'info']]
+        .filter(function (p) { return cnt[p[0]] > 0; })
+        .map(function (p) { return '<span class="badge badge-' + p[1] + ' mr-1">' + cnt[p[0]] + ' ' + p[0].toLowerCase() + '</span>'; }).join('');
     return '<div class="row"><div class="col-md-4 mb-4"><div class="card shadow"><div class="card-image" style="height:360px;"><img alt="" src="' + esc(b.cover || NOCOVER) + '" onerror="this.onerror=null;this.src=NOCOVER" style="width:100%;height:100%;object-fit:cover;margin:0"/></div></div></div>' +
       '<div class="col-md-8"><h3 class="font-weight-bold mb-2">' + esc(b.title) + '</h3><p class="text-muted mb-3"><i class="fas fa-user"></i> ' + esc(b.author) + '</p>' +
-      '<div class="mb-3"><span class="availability-item ' + (ok ? 'item-available' : 'item-onloan') + '">' + (ok ? 'Tersedia' : 'Sedang Dipinjam') + '</span> <span class="badge badge-light ml-2">Eksemplar: ' + b.stock + ' (tersedia ' + b.available_count + ')</span></div>' +
+      '<div class="mb-3"><span class="availability-item ' + (ok ? 'item-available' : 'item-onloan') + '">' + (ok ? 'Tersedia' : 'Sedang Dipinjam') + '</span> ' + sumHtml + '</div>' +
       '<table class="table table-sm"><tbody>' + row('Subjek', b.subject) + row('ISBN/ISSN', b.isbn) + row('Penerbit', b.publisher) + row('Tahun', b.year) + row('Edisi', b.edition) + row('Tempat Terbit', b.place) + row('Jenis Koleksi', b.coll_type) + row('GMD', b.gmd) + row('Bahasa', b.language) + row('Lokasi', b.location) +
       '<tr><th>Nomor Panggil</th><td><code>' + esc(b.callnumber || '-') + '</code></td></tr></tbody></table>' +
       (b.abstract ? '<h6 class="font-weight-bold">Abstrak</h6><p>' + esc(b.abstract) + '</p>' : '') +
@@ -634,6 +643,7 @@ var SECTIONS = [
   ['overdue', 'fa-exclamation-triangle', 'Keterlambatan', 'circulation'], ['reserves', 'fa-bookmark', 'Reservasi', 'circulation'], ['fines', 'fa-coins', 'Denda', 'circulation'],
   ['biblio', 'fa-book', 'Bibliografi', 'bibliography'], ['items', 'fa-barcode', 'Eksemplar', 'bibliography'], ['serials', 'fa-newspaper', 'Terbitan Berseri', 'bibliography'], ['files', 'fa-paperclip', 'Lampiran Digital', 'bibliography'],
   ['members', 'fa-users', 'Anggota', 'membership'], ['member_types', 'fa-id-card', 'Tipe Anggota', 'membership'],
+  ['loan_rules', 'fa-clock', 'Aturan Pinjam', 'membership'],
   ['masters', 'fa-tags', 'Master File', 'masters'], ['librarians', 'fa-user-tie', 'Pustakawan', 'masters'],
   ['stocktake', 'fa-clipboard-check', 'Stock Take', 'stocktake'], ['print', 'fa-print', 'Cetak Kartu/Label', 'membership'],
   ['reports', 'fa-chart-bar', 'Laporan', 'reporting'], ['visitors', 'fa-door-open', 'Pengunjung', 'reporting'],
@@ -647,9 +657,9 @@ var TB = {
     { n: 'year', l: 'Tahun', t: 'number' }, { n: 'edition', l: 'Edisi' }, { n: 'place', l: 'Tempat Terbit', dl: 'place' }, { n: 'callnumber', l: 'Nomor Panggil' }, { n: 'cover', l: 'URL Cover', up: 'img' },
     { n: 'gmd', l: 'GMD', dl: 'gmd' }, { n: 'coll_type', l: 'Jenis Koleksi', dl: 'coll_type' }, { n: 'language', l: 'Bahasa (id/en)', dl: 'language' }, { n: 'location', l: 'Lokasi', dl: 'location' },
     { n: 'attachment', l: 'Lampiran (pdf,audio,video)' }, { n: 'abstract', l: 'Abstrak', t: 'textarea' }] },
-  items: { t: 'Eksemplar', cols: [['item_code', 'Kode'], ['title', 'Judul'], ['location', 'Lokasi'], ['no_loan', 'Tdk Dipinjamkan'], ['on_loan', 'Dipinjam']], add: 1, edit: 1, del: 1, f: [
+  items: { t: 'Eksemplar', cols: [['item_code', 'Kode'], ['title', 'Judul'], ['location', 'Lokasi'], ['no_loan', 'Status'], ['on_loan', 'Dipinjam']], add: 1, edit: 1, del: 1, f: [
     { n: 'item_code', l: 'Kode Eksemplar', r: 1, key: 1 }, { n: 'biblio_id', l: 'ID Bibliografi', r: 1, t: 'number' }, { n: 'coll_type', l: 'Jenis Koleksi', dl: 'coll_type' }, { n: 'location', l: 'Lokasi', dl: 'location' },
-    { n: 'no_loan', l: 'Tidak boleh dipinjamkan', t: 'check' }] },
+    { n: 'no_loan', l: 'Status Eksemplar', t: 'select', o: [['0','Tersedia'],['1','Tidak dipinjamkan'],['2','Hilang'],['3','Rusak'],['4','Diperbaiki']] }] },
   members: { t: 'Anggota', cols: [['member_id', 'ID'], ['name', 'Nama'], ['class', 'Kelas'], ['type_name', 'Tipe'], ['expire_date', 'Berlaku s/d'], ['balance', 'Denda']], add: 1, edit: 1, del: 1, f: [
     { n: 'member_id', l: 'ID Anggota', r: 1, key: 1 }, { n: 'name', l: 'Nama', r: 1 }, { n: 'class', l: 'Kelas/Institusi' }, { n: 'gender', l: 'Jenis Kelamin', t: 'select', o: OPT_GENDER },
     { n: 'member_type_id', l: 'ID Tipe Anggota', t: 'number', r: 1 }, { n: 'email', l: 'Email' }, { n: 'phone', l: 'Telepon' }, { n: 'address', l: 'Alamat' }, { n: 'photo', l: 'URL Foto', up: 'img' },
@@ -657,7 +667,10 @@ var TB = {
   member_types: { t: 'Tipe Anggota', cols: [['id', 'ID'], ['name', 'Nama'], ['loan_limit', 'Batas Pinjam'], ['loan_periode', 'Hari'], ['reborrow_limit', 'Perpanjang'], ['fine_each_day', 'Denda/hari']], add: 1, edit: 1, del: 1, f: [
     { n: 'name', l: 'Nama Tipe', r: 1 }, { n: 'loan_limit', l: 'Batas pinjam (buku)', t: 'number' }, { n: 'loan_periode', l: 'Lama pinjam (hari)', t: 'number' }, { n: 'reserve_limit', l: 'Batas reservasi (0 = tidak boleh)', t: 'number' },
     { n: 'reborrow_limit', l: 'Batas perpanjangan', t: 'number' }, { n: 'fine_each_day', l: 'Denda per hari (Rp)', t: 'number' }, { n: 'grace_periode', l: 'Masa tenggang (hari)', t: 'number' }, { n: 'member_periode', l: 'Masa keanggotaan (hari)', t: 'number' }] },
-  librarians: { t: 'Pustakawan', cols: [['id', 'ID'], ['name', 'Nama'], ['position', 'Jabatan'], ['email', 'Email']], add: 1, edit: 1, del: 1, f: [
+    loan_rules: { t: 'Aturan Pinjam', cols: [['id', 'ID'], ['coll_type', 'Jenis Koleksi'], ['loan_days', 'Lama Pinjam (hari)'], ['allow_loan', 'Boleh Dipinjam']], add: 1, edit: 1, del: 1, f: [
+    { n: 'coll_type', l: 'Jenis Koleksi (harus sama persis dengan di buku)', r: 1, dl: 'coll_type' },
+    { n: 'loan_days', l: 'Lama pinjam (hari)', t: 'number' },
+    { n: 'allow_loan', l: 'Boleh dipinjam?', t: 'select', o: [['1', 'Boleh'], ['0', 'Tidak boleh (baca di tempat)']] }] }, librarians: { t: 'Pustakawan', cols: [['id', 'ID'], ['name', 'Nama'], ['position', 'Jabatan'], ['email', 'Email']], add: 1, edit: 1, del: 1, f: [
     { n: 'name', l: 'Nama', r: 1 }, { n: 'position', l: 'Jabatan' }, { n: 'email', l: 'Email' }, { n: 'photo', l: 'URL Foto', up: 'img' }, { n: 'social', l: 'Sosial media' }] },
   tka_questions: { t: 'Soal TKA', cols: [['id', 'ID'], ['category', 'Kategori'], ['question', 'Soal'], ['answer', 'Kunci']], add: 1, edit: 1, del: 1, f: [
     { n: 'category', l: 'Kategori' }, { n: 'question', l: 'Soal', t: 'textarea', r: 1 }, { n: 'opt_a', l: 'Pilihan A', r: 1 }, { n: 'opt_b', l: 'Pilihan B', r: 1 }, { n: 'opt_c', l: 'Pilihan C' }, { n: 'opt_d', l: 'Pilihan D' },
@@ -809,12 +822,75 @@ function admSettings() {
   });
 }
 
+/* ---- Pengaturan (kalender libur) ---- */
+var SET_LABELS = { library_name: 'Nama perpustakaan', holiday_days: 'Hari libur mingguan', holidays: 'Tanggal libur khusus (klik tanggalnya)', ignore_holiday_fine: 'Hari libur tidak dihitung denda (1/0)', visit_interval_min: 'Jeda check-in ulang (menit)', tka_count: 'Jumlah soal TKA default', notify_days: 'Pengingat email: H-berapa hari sebelum tempo', admin_email: 'Email penerima rekap harian (opsional)' };
+var CAL = { y: 0, m: 0, sel: {} };
+function calFmt(y, m, d) { return y + '-' + ('0' + (m + 1)).slice(-2) + '-' + ('0' + d).slice(-2); }
+function calSync() {
+  var inp = document.querySelector('#setForm [name="holidays"]'); if (!inp) return;
+  var list = Object.keys(CAL.sel).filter(function (k) { return CAL.sel[k]; }).sort();
+  inp.value = list.join(',');
+  $id('calList').innerHTML = list.length ? list.map(function (x) { return '<span class="badge badge-danger mr-1 mb-1">' + x + '</span>'; }).join('') : '<small class="text-muted">Belum ada tanggal libur khusus.</small>';
+}
+function calDraw() {
+  var box = $id('calBox'); if (!box) return;
+  var nama = ['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
+  var first = new Date(CAL.y, CAL.m, 1).getDay(), days = new Date(CAL.y, CAL.m + 1, 0).getDate();
+  var h = '<div class="d-flex justify-content-between align-items-center mb-2"><button type="button" class="btn btn-sm btn-outline-secondary" id="calPrev">&lsaquo;</button><strong>' + nama[CAL.m] + ' ' + CAL.y + '</strong><button type="button" class="btn btn-sm btn-outline-secondary" id="calNext">&rsaquo;</button></div>';
+  h += '<table class="table table-sm text-center mb-2"><thead><tr>' + ['Min','Sen','Sel','Rab','Kam','Jum','Sab'].map(function (x) { return '<th>' + x + '</th>'; }).join('') + '</tr></thead><tbody><tr>';
+  for (var i = 0; i < first; i++) h += '<td></td>';
+  for (var d = 1; d <= days; d++) {
+    var key = calFmt(CAL.y, CAL.m, d), on = CAL.sel[key];
+    h += '<td><button type="button" class="btn btn-sm btn-block ' + (on ? 'btn-danger' : 'btn-light') + '" data-cal="' + key + '">' + d + '</button></td>';
+    if ((first + d) % 7 === 0 && d < days) h += '</tr><tr>';
+  }
+  box.innerHTML = h + '</tr></tbody></table><div id="calList"></div>';
+  $id('calPrev').onclick = function () { CAL.m--; if (CAL.m < 0) { CAL.m = 11; CAL.y--; } calDraw(); calSync(); };
+  $id('calNext').onclick = function () { CAL.m++; if (CAL.m > 11) { CAL.m = 0; CAL.y++; } calDraw(); calSync(); };
+  Array.prototype.forEach.call(box.querySelectorAll('[data-cal]'), function (b) {
+    b.onclick = function () { var k = b.getAttribute('data-cal'); CAL.sel[k] = !CAL.sel[k]; calDraw(); calSync(); };
+  });
+  calSync();
+}
+function admSettings() {
+  $id('admBody').innerHTML = '<h4 class="mb-3">Pengaturan</h4><div id="setBox"></div>';
+  into('setBox', async function () {
+    var d = await CP.a('a_settings');
+    return '<form id="setForm" class="card card-body" style="max-width:640px">' + Object.keys(SET_LABELS).map(function (k) {
+      var lab = '<label class="small font-weight-bold">' + SET_LABELS[k] + '</label>';
+      if (k === 'holiday_days') {
+        var cur = String(d.settings[k] || '').split(',').map(function (x) { return x.trim(); });
+        return '<div class="form-group">' + lab + '<div>' + ['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'].map(function (n, i) {
+          return '<label class="mr-3"><input type="checkbox" data-hday="' + i + '"' + (cur.indexOf(String(i)) >= 0 ? ' checked' : '') + '/> ' + n + '</label>';
+        }).join('') + '</div><input type="hidden" name="holiday_days" value="' + esc(d.settings[k]) + '"/></div>';
+      }
+      if (k === 'holidays') return '<div class="form-group">' + lab + '<div id="calBox" class="border rounded p-2"></div><input type="hidden" name="holidays" value="' + esc(d.settings[k]) + '"/></div>';
+      return '<div class="form-group">' + lab + '<input class="form-control" name="' + k + '" value="' + esc(d.settings[k]) + '"/></div>';
+    }).join('') + '<button class="btn btn-primary">Simpan</button></form>';
+  }).then(function () {
+    var f = $id('setForm'); if (!f) return;
+    var now = new Date(); CAL.y = now.getFullYear(); CAL.m = now.getMonth(); CAL.sel = {};
+    String(f.elements.holidays.value || '').split(',').forEach(function (x) { x = x.trim(); if (x) CAL.sel[x] = true; });
+    calDraw();
+    Array.prototype.forEach.call(f.querySelectorAll('[data-hday]'), function (c) {
+      c.onchange = function () {
+        var v = []; Array.prototype.forEach.call(f.querySelectorAll('[data-hday]'), function (x) { if (x.checked) v.push(x.getAttribute('data-hday')); });
+        f.elements.holiday_days.value = v.join(',');
+      };
+    });
+    f.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      var o = {}; Object.keys(SET_LABELS).forEach(function (k) { o[k] = f.elements[k].value; });
+      try { await CP.a('a_settings_save', { settings: o }); CP.toast('Pengaturan disimpan'); } catch (er) { CP.toast(er.message, true); }
+    });
+  });
+}
 /* ---- Util admin ---- */
 function perm(m) { var s = lsGet('cp_admin'); return (s && s.perms && s.perms[m]) || ''; }
 function canW(m) { return perm(m) === 'w'; }
 function canSee(x) { if (x[0] === 'print') return !!(perm('membership') || perm('bibliography')); return !!perm(x[3]); }
-var KEYS = { biblio: 'id', items: 'item_code', members: 'member_id', member_types: 'id', librarians: 'id', masters: 'id', serials: 'id', files: 'id', tka_questions: 'id', users: 'username', groups: 'group_id', reserves: 'reserve_id' };
-var MODOF = { biblio: 'bibliography', items: 'bibliography', serials: 'bibliography', files: 'bibliography', members: 'membership', member_types: 'membership', librarians: 'masters', masters: 'masters', tka_questions: 'tka', users: 'system', groups: 'system', loans: 'circulation', reserves: 'circulation', fines: 'circulation', visitors: 'reporting', tka_results: 'reporting' };
+var KEYS = { biblio: 'id', items: 'item_code', members: 'member_id', member_types: 'id', loan_rules: 'id', librarians: 'id', masters: 'id', serials: 'id', files: 'id', tka_questions: 'id', users: 'username', groups: 'group_id', reserves: 'reserve_id' };
+var MODOF = { biblio: 'bibliography', items: 'bibliography', serials: 'bibliography', files: 'bibliography', members: 'membership', member_types: 'membership', loan_rules: 'membership', librarians: 'masters', masters: 'masters', tka_questions: 'tka', users: 'system', groups: 'system', loans: 'circulation', reserves: 'circulation', fines: 'circulation', visitors: 'reporting', tka_results: 'reporting' };
 var MODNAMES = { bibliography: 'Bibliografi (buku, eksemplar, berseri, lampiran)', membership: 'Keanggotaan', circulation: 'Sirkulasi, denda, reservasi', masters: 'Master file & pustakawan', reporting: 'Laporan, statistik, pengunjung', tka: 'Soal TKA', stocktake: 'Stock take', system: 'Sistem (pengguna, grup, pengaturan)' };
 var IMPCOLS = {
   biblio: ['title', 'author', 'subject', 'isbn', 'publisher', 'year', 'callnumber', 'cover', 'gmd', 'coll_type', 'language', 'location', 'edition', 'place', 'abstract', 'attachment', 'copies'],
@@ -878,7 +954,7 @@ function admTable(name) {
     (name === 'files' && w ? '<button class="btn btn-primary btn-sm mr-1" data-act="t-upfile">Unggah Lampiran</button>' : '') +
     (imp && w ? '<button class="btn btn-outline-success btn-sm mr-1" data-act="t-import">Impor CSV</button>' : '') +
     (imp ? '<button class="btn btn-outline-secondary btn-sm mr-1" data-act="t-export">Ekspor CSV</button>' : '') +
-    (name === 'masters' && w ? '<button class="btn btn-outline-info btn-sm" data-act="t-sync">Sinkron dari Bibliografi</button>' : '') + '</div></div>' +
+    (name === 'masters' && w ? '<button class="btn btn-outline-info btn-sm mr-1" data-act="t-sync">Sinkron dari Bibliografi</button><button class="btn btn-outline-warning btn-sm" data-act="t-rename">Ganti Nama Otoritas</button>' : '') + '</div></div>' +
     '<form id="tSearch" class="form-inline mb-3"><input class="form-control form-control-sm mr-2" id="tQ" placeholder="Cari..."/>' +
     (cfg.filters ? '<select class="custom-select custom-select-sm mr-2" id="tFilter">' + cfg.filters.map(function (f) { return '<option value="' + f[0] + '">' + f[1] + '</option>'; }).join('') + '</select>' : '') +
     '<button class="btn btn-sm btn-outline-primary">Cari</button></form><div id="tBox"></div>';
@@ -902,12 +978,15 @@ async function loadTable(name) {
       var tds = cfg.cols.map(function (c) {
         var v = r[c[0]];
         if (cfg.money && cfg.money.indexOf(c[0]) >= 0) v = rp(v);
-        else if (c[0] === 'no_loan' || c[0] === 'on_loan') v = (v === '1' || v === 1) ? 'Ya' : '';
+        else if (c[0] === 'allow_loan') v = (String(v) === '0') ? 'Tidak boleh' : 'Boleh';
+        else if (c[0] === 'no_loan') v = ['Tersedia', 'Tidak dipinjamkan', 'Hilang', 'Rusak', 'Diperbaiki'][Number(v) || 0] || 'Tersedia';
+else if (c[0] === 'on_loan') v = (v === '1' || v === 1) ? 'Ya' : '';
         else if (c[0] === 'perms') v = permSummary(v);
         return '<td>' + esc(String(v === undefined ? '' : v).slice(0, 90)) + '</td>';
       }).join('');
       var act = '';
       if (name === 'loans' && r.is_return !== '1' && wc) act = '<button class="btn btn-sm btn-success" data-act="a-return" data-code="' + esc(r.item_code) + '">Kembali</button> <button class="btn btn-sm btn-outline-primary" data-act="a-extend" data-id="' + esc(r.loan_id) + '">Perpanjang</button>';
+            if (cfg.pay && w) act += '<button class="btn btn-sm btn-outline-success" data-act="t-pay" data-id="' + esc(r.member_id) + '" data-amt="' + Math.max(0, Number(r.debet||0)-Number(r.credit||0)) + '">Bayar</button>';
       if (cfg.edit && w) act += '<button class="btn btn-sm btn-outline-secondary mr-1" data-act="t-edit" data-i="' + i + '"><i class="fas fa-edit"></i></button>';
       if (cfg.del && w) act += '<button class="btn btn-sm btn-outline-danger" data-act="t-del" data-i="' + i + '"><i class="fas fa-trash"></i></button>';
       return '<tr>' + tds + '<td class="text-nowrap">' + act + '</td></tr>';
@@ -1099,6 +1178,26 @@ document.addEventListener('click', async function (e) {
     else if (act === 't-import') importModal(parseHash().id);
     else if (act === 't-template') { var tn2 = parseHash().id; csvDownload('template_' + tn2 + '.csv', IMPCOLS[tn2], []); }
     else if (act === 't-sync') { var sy = await CP.a('a_masters_sync'); MCACHE = null; CP.toast(sy.added + ' data master ditambahkan'); loadTable('masters'); }
+    else if (act === 't-rename') {
+      var M = await getMasters();
+      var RT = { author: 'Pengarang', publisher: 'Penerbit', subject: 'Subjek', gmd: 'GMD', coll_type: 'Jenis Koleksi', location: 'Lokasi', language: 'Bahasa', place: 'Tempat Terbit' };
+      showModal('Ganti Nama Otoritas',
+        '<div class="form-group"><label class="small font-weight-bold">Jenis</label><select class="custom-select" id="rnType">' +
+        Object.keys(RT).map(function (k) { return '<option value="' + k + '">' + RT[k] + '</option>'; }).join('') + '</select></div>' +
+        '<div class="form-group"><label class="small font-weight-bold">Nama lama</label><select class="custom-select" id="rnOld"></select></div>' +
+        '<div class="form-group"><label class="small font-weight-bold">Nama baru</label><input class="form-control" id="rnNew" placeholder="Tulis nama yang benar"/></div>' +
+        '<p class="small text-muted mb-0">Semua buku yang memakai nama lama ikut keganti. Kalau nama baru sudah ada, keduanya disatukan.</p>',
+        async function () {
+          var r = await CP.a('a_masters_rename', { type: $id('rnType').value, old_name: $id('rnOld').value, new_name: $id('rnNew').value });
+          MCACHE = null;
+          CP.toast('"' + r.old_name + '" jadi "' + r.new_name + '", ' + r.biblio_changed + ' buku diperbarui' + (r.merged ? ' (disatukan)' : ''));
+          loadTable('masters');
+        }, 'Ganti Nama');
+      var fillOld = function () {
+        $id('rnOld').innerHTML = (M[$id('rnType').value] || []).map(function (x) { return '<option value="' + esc(x) + '">' + esc(x) + '</option>'; }).join('');
+      };
+      $id('rnType').onchange = fillOld; fillOld();
+    }
     else if (act === 't-upfile') upfileModal();
     else if (act === 'rep-export') { if (!LASTREP) { CP.toast('Tampilkan laporan dulu', true); return; } csvDownload('laporan.csv', LASTREP.cols, LASTREP.rows); }
     else if (act === 'st-view') admStock(id);
@@ -1170,74 +1269,16 @@ document.addEventListener('DOMContentLoaded', function () {
   renderRoute();
   if (window.jQuery && jQuery.fn.vegas) {
     jQuery('#appHeader').vegas({ delay: 5000, timer: false, transition: 'blur', animation: 'none', slides: [
-      { src: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNrPdtIQQKVg8lS449h9I7JeMYdcP2d7GxyQExeZZ6pDVgfaFMB67N09V90eNKmILEfsp7TVji4S-NnTJKaZX1NGfnZZSUEbX_a41NNEKbIbts5wK-hZbSqXEl1pu9DK0XJBQMto0cEcX5174SCWoSsuLp0beJtN4xPPzCUDL6aGEOhvNS4hASbKmaomw/s1600/lagi-kali-ini-pemandangan-aja.webp' },
-      { src: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8K9bne8XfYiuho4HH5o52-5E5ItlKQzNClsz8bwQZJUfXjz7sxadh7Hq7XD2Rku0b2eDzgcUPGmDLzh6kRI0UtGbZcuJ5vPQIwdMZ6dH57ZfiY5fYAExDtHsmOHPgBLJpg4IZuUDjyx6xike2LeTUtQobxnMaaConKKsESK0PKMy2sfNZO59xwXqISK8/s1600/buatkan-lagi.webp' },
-      { src: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKQNY7ihkDeuZRLDb9BVIqMZ9KcmILSTFw0fD0G-jWcKHOezEQzJxcGKOmNAjZtjajtCGp88l-afGbwI6_1ti0f8IikgvAlzsLm38v1dKoEF-mYYR5uElmM3_1sqCrvbrRYtl05IAi_AAHE3XML5SOV-9Kl7VrdH0NYiEiMkJRJggm75-JtqRMEaCW0Wc/s1600/mantap-bisakah-dirimu-buatkan-aku-gambar-persegi-p.webp' }] });
+      { src: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilu9Pj-t8cRctHKdU4zrZLGrofrFGYgtF0UdSLaFHWe8rw5uvK1IyhO6NGgCkeVR9cvd8U8lIB2jrpuHIuUp-ZUKlIwH7SrrXWYpLWlebrVhmAPik-5qwwggkHyagzTXnFkdomzDLFIZw8CDLSbyIJbiqFJkuA1qygU5c1V_See-v2VcRWGYynXJ_EHSw/s1600/image.png' },
+      { src: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijMOifhWrb1zCUED8c6wRIOyD53yLWrlJxLTXPsdA0YXQ5Ry42xm7E4HcsvUj3VqcYnCfj8hFgPy_kRPggBo8hSfo5J37gd2GCbrujKWyKNiR7XJ-Tz75Cw07TbrGjHemL0GR8LTtgioGIfO-sCp7HDzgQ04gY3izYGzcqFnn9xFCLK_kUUmQjfMMavw8/s1600/image.png' },
+      { src: 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiovIJNKcpWCADR5xcVguv-9asJYiljSKs50W6JFs3tAw-z10slQUNAjcst7LL-lRx10zyyuFugeAZE7wJ-psvTXikhXwVzIhywudPVnAyL7SdAkkYQPwhH4BD79hRdsYk9kT6IQlPmbygW-Vmz6ODjrHnNHpQOv7_FMrKsZ27EnaccMAAf1PpCB-2bZs/s1600/image.png' }] });
   }
 });
 
 //]]>
 </script>
 
-<!-- Popup Demo ZidPixel (muncul sekali per sesi) -->
-<div id='zidDemoPopup'>
-  <div class='zid-glass'>
-    <button aria-label='Tutup' class='zid-close' onclick='zidCloseDemo()' type='button'><i class='fas fa-times'/></button>
-    <img alt='ZidPixel' class='zid-logo' src='https://blogger.googleusercontent.com/img/a/AVvXsEitlzJ6GKez1UE0iabqxEaZ5odOXeBAcRkijySZy_n9hWYgjrvwMP3NaNR7-YnML4dI5Blp67JOyw9H-LXWTiYRCZsiimTn8waiRdf3YZ13CaU6f5DC_crLLHoU0PQCBcYGP6bZZpC-t5kDpORASga_GRNF95phsbvTx37rJDeFHMmZTu2xvJ1Hp_FaMnQ'/>
-    <div class='zid-badge'><i class='fas fa-flask'/> Website Demo</div>
-    <h3>ZidLib</h3>
-    <p class='zid-sub'><i class='fas fa-book-open'/> Sistem Perpustakaan Digital</p>
-    <p class='zid-desc'>Halo! Website ini adalah <b>demo</b> sistem perpustakaan digital berbasis web, lengkap dengan katalog, sirkulasi, keanggotaan, dan panel admin.</p>
-    <p class='zid-desc'>Mau pasang sistem seperti ini untuk sekolah / perpustakaanmu? Hubungi kami di <b>ZidPixel.biz.id</b></p>
-    <a class='zid-btn zid-btn-primary' href='https://zidpixel.biz.id' target='_blank'><i class='fas fa-rocket'/> Hubungi ZidPixel.biz.id</a>
-    <a class='zid-btn zid-btn-glass' href='https://portofoliodigitalzidanarkanasasongko.blogspot.com/' target='_blank'><i class='fas fa-briefcase'/> Lihat Portofolio Pembuat</a>
-    <button class='zid-skip' onclick='zidCloseDemo()' type='button'><i class='fas fa-eye'/> Lanjut lihat demo dulu</button>
-  </div>
-</div>
 
-<button aria-label='Info Demo' id='zidDemoFab' onclick='zidOpenDemo()' type='button'><i class='fas fa-exclamation'/><span>DEMO</span></button>
-
-<style>
-#zidDemoPopup{display:none;position:fixed;top:0;right:0;bottom:0;left:0;z-index:99999;background:rgba(8,20,35,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);align-items:center;justify-content:center;padding:16px;font-family:Arial,sans-serif}
-.zid-glass{position:relative;width:100%;max-width:440px;text-align:center;color:#fff;padding:32px 28px 26px;border-radius:22px;background:linear-gradient(145deg,rgba(255,255,255,.22),rgba(255,255,255,.08));backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border:1px solid rgba(255,255,255,.35);box-shadow:0 24px 60px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.45);animation:zidPop .35s ease}
-@keyframes zidPop{from{transform:scale(.92) translateY(12px);opacity:0}to{transform:scale(1) translateY(0);opacity:1}}
-.zid-close{position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.15);color:#fff;cursor:pointer}
-.zid-logo{width:96px;height:96px;object-fit:contain;border-radius:20px;background:rgba(255,255,255,.85);padding:8px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-.zid-badge{display:inline-block;margin:16px 0 8px;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35)}
-.zid-glass h3{margin:0;font-size:26px;font-weight:800}
-.zid-sub{margin:6px 0 16px;opacity:.9;font-size:14px}
-.zid-desc{margin:0 0 12px;font-size:15px;line-height:1.6;color:rgba(255,255,255,.92)}
-.zid-btn{display:block;text-decoration:none;font-weight:700;padding:13px;border-radius:12px;margin-top:10px;transition:.2s}
-.zid-btn i{margin-right:8px}
-.zid-btn-primary{background:linear-gradient(135deg,#128091,#0b3d5c);color:#fff;box-shadow:0 10px 24px rgba(11,61,92,.45)}
-.zid-btn-primary:hover{transform:translateY(-2px);color:#fff;text-decoration:none}
-.zid-btn-glass{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.4)}
-.zid-btn-glass:hover{background:rgba(255,255,255,.28);color:#fff;text-decoration:none}
-.zid-skip{margin-top:16px;border:none;background:none;color:rgba(255,255,255,.75);cursor:pointer;font-size:13px;text-decoration:underline}
-#zidDemoFab{position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:99998;display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 10px;border:1px solid rgba(255,255,255,.4);border-left:none;border-radius:0 16px 16px 0;background:linear-gradient(160deg,rgba(18,128,145,.85),rgba(11,61,92,.85));color:#fff;cursor:pointer;box-shadow:4px 8px 24px rgba(0,0,0,.3);transition:.2s}
-#zidDemoFab:hover{padding-left:16px}
-#zidDemoFab i{font-size:20px;animation:zidBlink 1s ease-in-out infinite}
-#zidDemoFab span{font-size:10px;font-weight:800;letter-spacing:2px;writing-mode:vertical-rl}
-@keyframes zidBlink{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.25;transform:scale(.85)}}
-</style>
-
-<script>
-//<![CDATA[
-function zidCloseDemo(){ document.getElementById('zidDemoPopup').style.display='none'; }
-function zidOpenDemo(){ document.getElementById('zidDemoPopup').style.display='flex'; }
-(function(){
-  var seen=false;
-  try{ seen=sessionStorage.getItem('zidSeen')==='1'; }catch(e){}
-  if(!seen){
-    setTimeout(function(){
-      zidOpenDemo();
-      try{ sessionStorage.setItem('zidSeen','1'); }catch(e){}
-    },800);
-  }
-  document.getElementById('zidDemoPopup').addEventListener('click',function(e){ if(e.target===this) zidCloseDemo(); });
-})();
-//]]>
-</script>
 
 </body>
 </html>
